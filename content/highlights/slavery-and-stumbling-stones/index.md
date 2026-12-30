@@ -18,7 +18,7 @@ If you wish to purchase an additional stone to memorialize an enslaved person wh
 
 A map of the Stumbling Stones in Fairlington can be found [at this link](https://umap.openstreetmap.de/en/map/stumbling-stone-locations_153625), or below.
 
-{{<fig src="files/Stumbling Stone Map" alt="" >}}
+{{<imgresize o=992x src="files/Stumbling Stone Map" alt="" >}}
 
 ### Introduction
 
@@ -99,7 +99,7 @@ At least once, Whiting advertised a sale of individuals he had enslaved. This 18
 
 {{<fig src="files/1811-12-09.png" caption="From the December 9, 1811 edition of the Alexandria Gazette.">}}
 
-Charles Whiting inherited Morven upon his father's death in the early 1830s. In September 1837, the younger Whiting advertised that he would be hiring out persons enslaved by him until Christmas.
+Upon Whiting's death in 1831, Morven was divided among three of his five surviving children: Charles Henry Whiting, Fairfax Herbert Whiting, and Ellen Marr Whiting. (The two other children, George William Carlyle Whiting and William Wilmer Whiting, inherited other land that had been owned by their father.) In 1837, Charles Henry Whiting advertised that he would be hiring out persons enslaved by him until Christmas.
 
 {{<fig src="files/1837-09-02.png" caption="From the September 2, 1837 edition of the Alexandria Gazette.">}}
 
